@@ -169,5 +169,14 @@
     "benchmark_call_share": 0.029,
     "benchmark_call_premium": 33107032.0,
     "benchmark_put_premium": 1108333848.0
+  },
+  {
+    "date": "2026-12-12",
+    "direction": "Bearish divergence",
+    "score": 33,
+    "spy_change_pct": 0.52,
+    "benchmark_call_share": 0.398,
+    "benchmark_call_premium": 152829878.0,
+    "benchmark_put_premium": 230920293.0
   }
 ]
