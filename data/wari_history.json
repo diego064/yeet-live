@@ -187,5 +187,14 @@
     "benchmark_call_share": 0.091,
     "benchmark_call_premium": 53961609.0,
     "benchmark_put_premium": 537426592.0
+  },
+  {
+    "date": "2026-12-16",
+    "direction": "Agreeing",
+    "score": 0,
+    "spy_change_pct": -1.68,
+    "benchmark_call_share": 0.499,
+    "benchmark_call_premium": 1260990366.0,
+    "benchmark_put_premium": 1265003734.0
   }
 ]
