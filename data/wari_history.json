@@ -223,5 +223,14 @@
     "benchmark_call_share": 0.927,
     "benchmark_call_premium": 977208499.0,
     "benchmark_put_premium": 77403357.0
+  },
+  {
+    "date": "2026-12-22",
+    "direction": "Bullish divergence",
+    "score": 42,
+    "spy_change_pct": -0.67,
+    "benchmark_call_share": 0.625,
+    "benchmark_call_premium": 540594430.0,
+    "benchmark_put_premium": 324204932.0
   }
 ]
