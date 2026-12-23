@@ -237,9 +237,9 @@
     "date": "2026-12-23",
     "direction": "Agreeing",
     "score": 0,
-    "spy_change_pct": 0.45,
-    "benchmark_call_share": 0.973,
-    "benchmark_call_premium": 1251837092.0,
-    "benchmark_put_premium": 35093509.0
+    "spy_change_pct": 0.74,
+    "benchmark_call_share": 0.999,
+    "benchmark_call_premium": 2839676580.0,
+    "benchmark_put_premium": 1670907.0
   }
 ]
